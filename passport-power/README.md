@@ -57,4 +57,3 @@ mvn verify
 - Визовые требования: [imorte/passport-index-data](https://github.com/imorte/passport-index-data), лицензия MIT, источник passportindex.org.
 - Контуры стран: [Natural Earth](https://github.com/nvkelso/natural-earth-vector), public domain. Самые маленькие государства на карте не видны, но есть в таблице.
 
-> Это снимок данных. Визовые правила меняются: перед поездкой проверяйте их в консульстве страны назначения.
